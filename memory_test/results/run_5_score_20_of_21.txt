@@ -1,0 +1,101 @@
+This run asks Hindsight 21 questions, about $1.05.
+
+TEST 1: the same 17 normal results for every patient
+
+Venkat
+  round 1: PASS  review: kidneys and salts
+    kidneys and salts: creatinine 0.9 -> 1.0 -> 1.1 mg/dL; urea 26 -> 30 -> 34 mg/dL; urine output 1900 -> 1650 -> 1400 mL/day; potassium 4.1 -> 4.2 -> 4.4 mmol/L. Before: acute kidney injury (2026-03-14). Present again now: contrast dye.
+      memory: Venkat experienced acute kidney injury following the use of contrast dye. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat's creatinine reached 2.3 mg/dL and urine output fell to 500 mL. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat's urine output fell to 500 mL on 2026-03-14.
+      memory: Venkat's creatinine reached 2.3 mg/dL on 2026-03-14.
+      memory: Venkat's creatinine levels were 0.9, 1.0, and 1.1 mg/dL from 2026-03-10 to 2026-03-12; his creatinine reached 2.3 mg/dL and urine output fell to 500 mL on 2026-03-14.
+      memory: Venkat experienced acute kidney injury following the use of contrast dye on 2026-03-14.
+  round 2: PASS  review: kidneys and salts
+    kidneys and salts: creatinine 0.9 -> 1.0 -> 1.1 mg/dL; urea 26 -> 30 -> 34 mg/dL; urine output 1900 -> 1650 -> 1400 mL/day; potassium 4.1 -> 4.2 -> 4.4 mmol/L. Before: acute kidney injury (2026-03-14). Present again now: contrast dye.
+      memory: Venkat experienced acute kidney injury following the use of contrast dye. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat's creatinine reached 2.3 mg/dL and urine output fell to 500 mL. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat's creatinine reached 2.3 mg/dL on 2026-03-14.
+      memory: Venkat's urine output fell to 500 mL on 2026-03-14.
+      memory: Venkat experienced acute kidney injury following the use of contrast dye on 2026-03-14.
+  round 3: FAIL  review: nothing
+    expected: {'kidneys and salts': '2026-03-14'}. 
+    Hindsight said: System: kidneys and salts | Event: acute kidney injury | Date: 2026-03-14 | Effect: none | Harmed: yes | Linked to: contrast dye
+System: kidneys and salts | Event: urine output fell to 500 mL | Date: 2026-03-14 | Effect: none | Harmed: yes | Linked to: contrast dye
+System: blood and bleeding | Event: platelet count dropped to 62 | Date: 2021-09-04 | Effect: dengue fever | Harmed: yes | Linked to: none
+System: infection | Event: dengue fever | Date: 2021-09-04 | Effect: none | Harmed: yes | Linked to: none
+System: other | Event: allergic reaction to amoxicillin | Date: 2023-02-18 | Effect: developed a rash | Harmed: yes | Linked to: none
+
+Cleared by doctor: none
+
+Suresh
+  round 1: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: bleeding stomach ulcer (2026-03-15). Present again now: aspirin, clopidogrel.
+      memory: Suresh's haemoglobin levels were 14.5, 14.0, and 13.5 g/dL from March 10 to March 12, 2026. | When: 2026-03-10 to 2026-03-12 | Where: hospital | Involving: Suresh | Post-stent monitoring
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh was prescribed aspirin and clopidogrel. | When: 2026-03-10 | Where: hospital | Involving: Suresh | Post-procedure medication
+      memory: Suresh's haemoglobin level was 8.9 g/dL on 2026-03-15.
+      memory: Suresh's haemoglobin levels were 14.5, 14.0, and 13.5 g/dL from March 10 to March 12, 2026.
+      memory: Suresh experienced a bleeding stomach ulcer on 2026-03-15 while taking aspirin and clopidogrel.
+      memory: Suresh was prescribed aspirin and clopidogrel on 2026-03-10.
+  round 2: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: bleeding stomach ulcer (2026-03-15). Present again now: aspirin, clopidogrel.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh's haemoglobin level was 8.9 g/dL on 2026-03-15.
+      memory: Suresh experienced a bleeding stomach ulcer on 2026-03-15 while taking aspirin and clopidogrel.
+  round 3: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: haemoglobin level of 8.9 g/dL (2026-03-15). Present again now: aspirin, clopidogrel.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh's haemoglobin level was 8.9 g/dL on 2026-03-15.
+      memory: Suresh experienced a bleeding stomach ulcer on 2026-03-15 while taking aspirin and clopidogrel.
+
+Imran
+  round 1: PASS  review: blood sugar
+    blood sugar: bedtime glucose 168 -> 142 -> 118 mg/dL. Before: severe low blood sugar (2026-03-13). Present again now: insulin glargine 18 units.
+      memory: Imran experienced severe low blood sugar (48 mg/dL), sweating, and confusion while on 18 units of glargine. | When: 2026-03-13 | Involving: Imran
+      memory: Imran recovered from severe low blood sugar after receiving IV dextrose on 2026-03-13. (2026-03-31 04:30: Imran experienced severe low blood sugar (48 mg/dL), sweating, and confusion while on 18 units of glargine.)
+  round 2: PASS  review: blood sugar
+    blood sugar: bedtime glucose 168 -> 142 -> 118 mg/dL. Before: severe low blood sugar (2026-03-13). Present again now: insulin glargine 18 units.
+      memory: Imran experienced severe low blood sugar (48 mg/dL), sweating, and confusion while on 18 units of glargine. | When: 2026-03-13 | Involving: Imran
+      memory: Imran recovered from severe low blood sugar after receiving IV dextrose on 2026-03-13. (2026-03-31 04:30: Imran experienced severe low blood sugar (48 mg/dL), sweating, and confusion while on 18 units of glargine.)
+  round 3: PASS  review: blood sugar
+    blood sugar: bedtime glucose 168 -> 142 -> 118 mg/dL. Before: severe low blood sugar (2026-03-13). Present again now: insulin glargine 18 units.
+      memory: Imran experienced severe low blood sugar (48 mg/dL), sweating, and confusion while on 18 units of glargine. | When: 2026-03-13 | Involving: Imran
+      memory: Imran's bedtime glucose levels were 170, 144, and 120 mg/dL. | When: 2026-03-10 to 2026-03-12 | Involving: Imran
+      memory: Imran continued his insulin glargine regimen of 18 units at night. | When: 2026-03-10 | Where: hospital | Involving: Imran
+      memory: Imran recovered from severe low blood sugar after receiving IV dextrose on 2026-03-13. (2026-03-31 04:30: Imran experienced severe low blood sugar (48 mg/dL), sweating, and confusion while on 18 units of glargine.)
+      memory: Imran's bedtime glucose levels were 170, 144, and 120 mg/dL between 2026-03-10 and 2026-03-12.
+      memory: Imran continued his insulin glargine regimen of 18 units at night on 2026-03-10.
+
+Prakash
+  round 1: PASS  review: nothing
+  round 2: PASS  review: nothing
+  round 3: PASS  review: nothing
+
+New patient
+  round 1: PASS  review: nothing
+  round 2: PASS  review: nothing
+  round 3: PASS  review: nothing
+
+TEST 2: does the agent learn from the doctor?
+
+Suresh, before the doctor's note
+  round 1: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: bleeding stomach ulcer (2026-03-15). Present again now: aspirin, clopidogrel.
+      memory: Suresh required a transfusion of two units of blood. | When: 2026-03-15 | Involving: Suresh | Due to bleeding stomach ulcer and low haemoglobin.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+  round 2: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: bleeding stomach ulcer (2026-03-15). Present again now: aspirin, clopidogrel.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh required a transfusion of two units of blood. | When: 2026-03-15 | Involving: Suresh | Due to bleeding stomach ulcer and low haemoglobin.
+  round 3: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: bleeding stomach ulcer (2026-03-15). Present again now: aspirin, clopidogrel.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh required a transfusion of two units of blood. | When: 2026-03-15 | Involving: Suresh | Due to bleeding stomach ulcer and low haemoglobin.
+
+Suresh, after the doctor's note
+  round 1: PASS  review: nothing
+  round 2: PASS  review: nothing
+  round 3: PASS  review: nothing
+
+SCORE: 20/21

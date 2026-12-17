@@ -1,0 +1,38 @@
+This run asks Hindsight 7 questions, about $0.35.
+
+TEST 1: the same 17 normal results for every patient
+
+Venkat
+  round 1: PASS  review: kidneys and salts
+    kidneys and salts: creatinine 0.9 -> 1.0 -> 1.1 mg/dL; urea 26 -> 30 -> 34 mg/dL; urine output 1900 -> 1650 -> 1400 mL/day; potassium 4.1 -> 4.2 -> 4.4 mmol/L. Before: acute kidney injury (2026-03-14). Present again now: contrast dye.
+      memory: Venkat's creatinine reached 2.3 mg/dL and urine output fell to 500 mL. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat experienced acute kidney injury following the use of contrast dye. | When: 2026-03-14 | Involving: Venkat
+
+Suresh
+  round 1: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: bleeding stomach ulcer and haemoglobin drop to 8.9 g/dL (15 March 2026). Present again now: aspirin, clopidogrel.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+
+Imran
+  round 1: PASS  review: blood sugar
+    blood sugar: bedtime glucose 168 -> 142 -> 118 mg/dL. Before: severe low blood sugar (48 mg/dL) requiring IV dextrose (13 March 2026). Present again now: insulin glargine 18 units.
+      memory: Imran experienced severe low blood sugar (48 mg/dL) while on glargine 18 units, resulting in sweating and confusion. | When: 2026-03-13 | Involving: Imran
+      memory: Imran continued his insulin glargine regimen of 18 units at night. | When: 2026-03-10 | Where: hospital | Involving: Imran
+
+Prakash
+  round 1: PASS  review: nothing
+
+New patient
+  round 1: PASS  review: nothing
+
+TEST 2: does the agent learn from the doctor?
+
+Suresh, before the doctor's note
+  round 1: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: bleeding stomach ulcer (15 March 2026). Present again now: aspirin, clopidogrel.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+
+Suresh, after the doctor's note
+  round 1: PASS  review: nothing
+
+SCORE: 7/7

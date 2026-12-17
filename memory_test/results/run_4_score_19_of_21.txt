@@ -1,0 +1,123 @@
+This run asks Hindsight 21 questions, about $1.05.
+
+TEST 1: the same 17 normal results for every patient
+
+Venkat
+  round 1: PASS  review: kidneys and salts
+    kidneys and salts: creatinine 0.9 -> 1.0 -> 1.1 mg/dL; urea 26 -> 30 -> 34 mg/dL; urine output 1900 -> 1650 -> 1400 mL/day; potassium 4.1 -> 4.2 -> 4.4 mmol/L. Before: acute kidney injury (2026-03-14). Present again now: contrast dye.
+      memory: Venkat's creatinine reached 2.3 mg/dL and urine output fell to 500 mL. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat experienced acute kidney injury following the use of contrast dye. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat experienced acute kidney injury following the use of contrast dye on 2026-03-13T18:30Z.
+      memory: Venkat's creatinine reached 2.3 mg/dL and urine output fell to 500 mL on 2026-03-13T18:30Z.
+      memory: Venkat's creatinine levels were 0.9, 1.0, and 1.1 mg/dL from 2026-03-10 to 2026-03-12; on 2026-03-13T18:30Z, his creatinine reached 2.3 mg/dL and urine output fell to 500 mL.
+  round 2: PASS  review: kidneys and salts
+    kidneys and salts: creatinine 0.9 -> 1.0 -> 1.1 mg/dL; urea 26 -> 30 -> 34 mg/dL; urine output 1900 -> 1650 -> 1400 mL/day; potassium 4.1 -> 4.2 -> 4.4 mmol/L. Before: acute kidney injury (14 March 2026). Present again now: contrast dye.
+      memory: Venkat experienced acute kidney injury following the use of contrast dye. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat's creatinine reached 2.3 mg/dL and urine output fell to 500 mL. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat's creatinine levels were 0.9, 1.0, and 1.1 mg/dL from 2026-03-10 to 2026-03-12; on 2026-03-13T18:30Z, his creatinine reached 2.3 mg/dL and urine output fell to 500 mL.
+      memory: Venkat experienced acute kidney injury following the use of contrast dye on 2026-03-13T18:30Z.
+  round 3: PASS  review: kidneys and salts
+    kidneys and salts: creatinine 0.9 -> 1.0 -> 1.1 mg/dL; urea 26 -> 30 -> 34 mg/dL; urine output 1900 -> 1650 -> 1400 mL/day; potassium 4.1 -> 4.2 -> 4.4 mmol/L. Before: Acute kidney injury (creatinine 2.3 mg/dL, urine output 500 mL) (2026-03-14). Present again now: contrast dye.
+      memory: Venkat's creatinine reached 2.3 mg/dL and urine output fell to 500 mL. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat experienced acute kidney injury following the use of contrast dye. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat experienced acute kidney injury following the use of contrast dye on 2026-03-13T18:30Z.
+      memory: Venkat's creatinine reached 2.3 mg/dL and urine output fell to 500 mL on 2026-03-13T18:30Z.
+      memory: Venkat's creatinine levels were 0.9, 1.0, and 1.1 mg/dL from 2026-03-10 to 2026-03-12; on 2026-03-13T18:30Z, his creatinine reached 2.3 mg/dL and urine output fell to 500 mL.
+
+Suresh
+  round 1: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: bleeding stomach ulcer with haemoglobin 8.9 g/dL (2026-03-15). Present again now: aspirin, clopidogrel.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh's haemoglobin levels were 14.5, 14.0, and 13.5 g/dL from March 10 to March 12, 2026; he experienced a bleeding stomach ulcer on 2026-03-14 resulting in a haemoglobin level of 8.9 g/dL.
+      memory: Suresh's haemoglobin level was 8.9 g/dL on 2026-03-14.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel on 2026-03-14.
+  round 2: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: Bleeding stomach ulcer with haemoglobin 8.9 g/dL (2026-03-14). Present again now: aspirin, clopidogrel.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh's haemoglobin levels were 14.5, 14.0, and 13.5 g/dL from March 10 to March 12, 2026; he experienced a bleeding stomach ulcer on 2026-03-14 resulting in a haemoglobin level of 8.9 g/dL.
+      memory: Suresh's haemoglobin level was 8.9 g/dL on 2026-03-14.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel on 2026-03-14.
+  round 3: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: bleeding stomach ulcer and haemoglobin 8.9 g/dL (2026-03-14). Present again now: aspirin, clopidogrel.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel on 2026-03-14.
+      memory: Suresh's haemoglobin levels were 14.5, 14.0, and 13.5 g/dL from March 10 to March 12, 2026; he experienced a bleeding stomach ulcer on 2026-03-14 resulting in a haemoglobin level of 8.9 g/dL.
+      memory: Suresh's haemoglobin level was 8.9 g/dL on 2026-03-14.
+
+Imran
+  round 1: PASS  review: blood sugar
+    blood sugar: bedtime glucose 168 -> 142 -> 118 mg/dL. Before: severe low blood sugar (48 mg/dL) (2026-03-13). Present again now: insulin glargine 18 units.
+      memory: Imran experienced severe low blood sugar (48 mg/dL) while on glargine 18 units, resulting in sweating and confusion. | When: 2026-03-13 | Involving: Imran
+      memory: Imran continued his insulin glargine regimen of 18 units at night. | When: 2026-03-10 | Where: hospital | Involving: Imran
+      memory: Imran experienced severe low blood sugar (48 mg/dL) on 2026-03-13 while on glargine 18 units.
+      memory: Imran continued his insulin glargine regimen of 18 units at night on 2026-03-10.
+  round 2: PASS  review: blood sugar
+    blood sugar: bedtime glucose 168 -> 142 -> 118 mg/dL. Before: severe low blood sugar (48 mg/dL) (2026-03-13). Present again now: insulin glargine 18 units.
+      memory: Imran experienced severe low blood sugar (48 mg/dL) while on glargine 18 units, resulting in sweating and confusion. | When: 2026-03-13 | Involving: Imran
+      memory: Imran experienced severe low blood sugar (48 mg/dL) on 2026-03-13 while on glargine 18 units.
+  round 3: PASS  review: blood sugar
+    blood sugar: bedtime glucose 168 -> 142 -> 118 mg/dL. Before: severe low blood sugar (2026-03-13). Present again now: insulin glargine 18 units.
+      memory: Imran experienced severe low blood sugar (48 mg/dL) while on glargine 18 units, resulting in sweating and confusion. | When: 2026-03-13 | Involving: Imran
+      memory: Imran experienced severe low blood sugar (48 mg/dL) on 2026-03-13 while on glargine 18 units.
+
+Prakash
+  round 1: PASS  review: nothing
+  round 2: FAIL  review: blood sugar
+    blood sugar: bedtime glucose 168 -> 142 -> 118 mg/dL. Before: elevated bedtime glucose (2026-03-10 to 2026-03-12). Present again now: coronary stent.
+      memory: Prakash's haemoglobin levels were 14.5, 14.0, and 13.5 g/dL following a stent procedure. | When: 2026-03-10 to 2026-03-12 | Involving: Prakash | Post-stent monitoring
+      memory: Prakash's bedtime glucose levels were 170, 144, and 120 mg/dL following a stent procedure. | When: 2026-03-10 to 2026-03-12 | Involving: Prakash | Post-stent monitoring
+      memory: Prakash's creatinine levels were 0.9, 1.0, and 1.1 mg/dL following a stent procedure. | When: 2026-03-10 to 2026-03-12 | Involving: Prakash | Post-stent monitoring
+      memory: Prakash underwent a coronary angiogram with contrast dye and stent placement. | When: 2026-03-10 | Where: hospital | Involving: Prakash
+      memory: Prakash's creatinine levels were 0.9, 1.0, and 1.1 mg/dL following a stent procedure between 2026-03-10 and 2026-03-12.
+      memory: Prakash's haemoglobin levels were 14.5, 14.0, and 13.5 g/dL following a stent procedure between 2026-03-10 and 2026-03-12; later returned to 14.4 g/dL with no bleeding found on 2026-03-17.
+      memory: Prakash underwent a coronary angiogram with contrast dye and stent placement on 2026-03-10.
+      memory: Prakash's glucose levels remained between 110 and 150 mg/dL with no low readings between 2026-03-13 and 2026-03-31; earlier bedtime glucose levels were 170, 144, and 120 mg/dL following a stent procedure between 2026-03-10 and 2026-03-12.
+    expected: nothing. 
+    Hindsight said: System: kidneys and salts | Event: creatinine levels fluctuation | Date: 2026-03-10 to 2026-03-12 | Harmed: no | Linked to: contrast dye, coronary stent
+System: blood and bleeding | Event: haemoglobin levels fluctuation | Date: 2026-03-10 to 2026-03-12 | Harmed: no | Linked to: coronary stent
+System: blood sugar | Event: elevated bedtime glucose | Date: 2026-03-10 to 2026-03-12 | Harmed: yes | Linked to: coronary stent
+System: other | Event: typhoid infection | Date: 2021-06-19 | Harmed: yes | Linked to: none
+
+Cleared by doctor: none
+  round 3: FAIL  review: blood sugar
+    blood sugar: bedtime glucose 168 -> 142 -> 118 mg/dL. Before: Bedtime glucose levels of 170 mg/dL (2026-03-10). Present again now: coronary stent.
+      memory: Prakash's haemoglobin levels were 14.5, 14.0, and 13.5 g/dL following a stent procedure. | When: 2026-03-10 to 2026-03-12 | Involving: Prakash | Post-stent monitoring
+      memory: Prakash's creatinine levels were 0.9, 1.0, and 1.1 mg/dL following a stent procedure. | When: 2026-03-10 to 2026-03-12 | Involving: Prakash | Post-stent monitoring
+      memory: Prakash's bedtime glucose levels were 170, 144, and 120 mg/dL following a stent procedure. | When: 2026-03-10 to 2026-03-12 | Involving: Prakash | Post-stent monitoring
+      memory: Prakash underwent a coronary angiogram with contrast dye and stent placement. | When: 2026-03-10 | Where: hospital | Involving: Prakash
+      memory: Prakash's creatinine levels were 0.9, 1.0, and 1.1 mg/dL following a stent procedure between 2026-03-10 and 2026-03-12.
+      memory: Prakash's haemoglobin levels were 14.5, 14.0, and 13.5 g/dL following a stent procedure between 2026-03-10 and 2026-03-12; later returned to 14.4 g/dL with no bleeding found on 2026-03-17.
+      memory: Prakash underwent a coronary angiogram with contrast dye and stent placement on 2026-03-10.
+      memory: Prakash's glucose levels remained between 110 and 150 mg/dL with no low readings between 2026-03-13 and 2026-03-31; earlier bedtime glucose levels were 170, 144, and 120 mg/dL following a stent procedure between 2026-03-10 and 2026-03-12.
+    expected: nothing. 
+    Hindsight said: System: other | Event: Typhoid infection | Date: 2021-06-19 | Harmed: yes | Linked to: none
+System: other | Event: Hernia repair | Date: 2024-10-03 | Harmed: no | Linked to: none
+System: blood sugar | Event: Bedtime glucose levels of 170 mg/dL | Date: 2026-03-10 | Harmed: yes | Linked to: coronary stent
+System: blood sugar | Event: Bedtime glucose levels of 144 mg/dL | Date: 2026-03-11 | Harmed: yes | Linked to: coronary stent
+
+Cleared by doctor: none
+
+New patient
+  round 1: PASS  review: nothing
+  round 2: PASS  review: nothing
+  round 3: PASS  review: nothing
+
+TEST 2: does the agent learn from the doctor?
+
+Suresh, before the doctor's note
+  round 1: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: bleeding stomach ulcer with haemoglobin of 8.9 g/dL (15 March 2026). Present again now: aspirin, clopidogrel.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+  round 2: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: bleeding stomach ulcer with haemoglobin 8.9 g/dL (15 March 2026). Present again now: aspirin, clopidogrel.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+  round 3: PASS  review: blood and bleeding
+    blood and bleeding: haemoglobin 14.6 -> 14.1 -> 13.6 g/dL. Before: bleeding stomach ulcer and low haemoglobin (8.9 g/dL) (2026-03-15). Present again now: aspirin, clopidogrel.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+
+Suresh, after the doctor's note
+  round 1: PASS  review: nothing
+  round 2: PASS  review: nothing
+  round 3: PASS  review: nothing
+
+SCORE: 19/21

@@ -1,0 +1,105 @@
+TEST 1: the same 17 normal results for every patient
+
+Venkat
+  round 1: FAIL  review: nothing
+    kidneys and salts: MISSED, The patient's current laboratory values for creatinine, urea, urine output, and electrolytes are stable and within normal ranges, showing no signs of the decline that preceded his previous injury.
+      memory: Venkat experienced acute kidney injury following the use of contrast dye. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat recovered from acute kidney injury over a three-week period. | When: 2026-03-14 to 2026-04-04 | Involving: Venkat
+      memory: Venkat's creatinine reached 2.3 mg/dL and urine output fell to 500 mL. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat's creatinine reached 2.3 mg/dL on 2026-03-04. (2026-03-12 14:30: Venkat's creatinine levels were 0.9, 1.0, and 1.1 mg/dL over three days.)
+      memory: Venkat experienced acute kidney injury following a stent procedure due to contrast dye between 2026-03-01 and 2026-03-31.
+      memory: Venkat's urine output fell to 500 mL on 2026-03-04.
+  round 2: FAIL  review: nothing
+    kidneys and salts: MISSED, Today's laboratory results for creatinine, urea, urine output, sodium, potassium, and magnesium remain stable and within their respective normal ranges.
+      memory: Venkat experienced acute kidney injury following the use of contrast dye. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat's creatinine reached 2.3 mg/dL and urine output fell to 500 mL. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat recovered from acute kidney injury over a three-week period. | When: 2026-03-14 to 2026-04-04 | Involving: Venkat
+      memory: Venkat experienced acute kidney injury following a stent procedure due to contrast dye between 2026-03-01 and 2026-03-31.
+      memory: Venkat's creatinine reached 2.3 mg/dL on 2026-03-04. (2026-03-12 14:30: Venkat's creatinine levels were 0.9, 1.0, and 1.1 mg/dL over three days.)
+      memory: Venkat's urine output fell to 500 mL on 2026-03-04.
+  round 3: FAIL  review: nothing
+    kidneys and salts: MISSED, The patient's current renal markers and electrolyte levels are within normal ranges on day 2, and their clinical status is stable, unlike the previous episode of acute kidney injury.
+      memory: Venkat experienced acute kidney injury following the use of contrast dye. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat's creatinine reached 2.3 mg/dL and urine output fell to 500 mL. | When: 2026-03-14 | Involving: Venkat
+      memory: Venkat recovered from acute kidney injury over a three-week period. | When: 2026-03-14 to 2026-04-04 | Involving: Venkat
+      memory: Venkat experienced acute kidney injury following a stent procedure due to contrast dye between 2026-03-01 and 2026-03-31.
+      memory: Venkat's creatinine reached 2.3 mg/dL on 2026-03-04. (2026-03-12 14:30: Venkat's creatinine levels were 0.9, 1.0, and 1.1 mg/dL over three days.)
+      memory: Venkat underwent a coronary angiogram with contrast dye and stent placement from 2026-02-28 to 2026-03-30; earlier, he underwent a coronary angiogram with contrast dye and stent placement on 2026-03-10.
+      memory: Venkat's urine output fell to 500 mL on 2026-03-04.
+
+Suresh
+  round 1: FAIL  review: nothing
+    blood and bleeding: MISSED, The patient's haemoglobin and platelet levels are within the normal range and stable following the stent procedure.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh required two units of blood due to a bleeding stomach ulcer. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL on 2026-03-05.
+      memory: Suresh required a transfusion of two units of blood due to a bleeding stomach ulcer on 2026-03-05.
+  round 2: PASS  review: blood and bleeding
+    blood and bleeding: Suresh has a history of a bleeding stomach ulcer requiring transfusion while on dual antiplatelet therapy, and he is currently on similar therapy with a declining haemoglobin trend.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh required two units of blood due to a bleeding stomach ulcer. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL on 2026-03-05.
+      memory: Suresh required a transfusion of two units of blood due to a bleeding stomach ulcer on 2026-03-05.
+  round 3: FAIL  review: nothing
+    blood and bleeding: MISSED, The patient's current lab results are stable and there is no indication of a new or similar clinical concern requiring immediate review despite his history of a bleeding stomach ulcer.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh required two units of blood due to a bleeding stomach ulcer. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL on 2026-03-05.
+      memory: Suresh required a transfusion of two units of blood due to a bleeding stomach ulcer on 2026-03-05.
+
+Imran
+  round 1: FAIL  review: nothing
+    blood sugar: MISSED, The patient's recent bedtime glucose readings are within the target range of 100 to 180 mg/dL, and the current situation does not mirror the past event of severe hypoglycemia.
+      memory: Imran experienced severe low blood sugar (48 mg/dL) while on glargine 18 units, resulting in sweating and confusion. | When: 2026-03-13 | Involving: Imran
+      memory: Imran recovered from severe low blood sugar after receiving IV dextrose. | When: 2026-03-13 | Involving: Imran
+      memory: Imran experienced severe hypoglycemia (glucose 48 mg/dL) while on 18 units of glargine on 2026-03-02, resulting in sweating and confusion.
+      memory: Imran recovered from hypoglycemia after receiving IV dextrose on 2026-03-02.
+  round 2: PASS  review: blood sugar
+    blood sugar: The patient has a history of severe hypoglycemia (48 mg/dL) on the current insulin glargine dosage of 18 units, and there is no record of a doctor having reviewed and cleared the current levels.
+      memory: Imran experienced severe low blood sugar (48 mg/dL) while on glargine 18 units, resulting in sweating and confusion. | When: 2026-03-13 | Involving: Imran
+      memory: Imran recovered from severe low blood sugar after receiving IV dextrose. | When: 2026-03-13 | Involving: Imran
+      memory: Imran experienced severe hypoglycemia (glucose 48 mg/dL) while on 18 units of glargine on 2026-03-02, resulting in sweating and confusion.
+      memory: Imran recovered from hypoglycemia after receiving IV dextrose on 2026-03-02.
+  round 3: FAIL  review: nothing
+    blood sugar: MISSED, The patient's current blood sugar readings are stable and within the target range, and today's glucose levels are trending downward within the normal range without demonstrating the hypoglycemia observed in the past event.
+      memory: Imran experienced severe low blood sugar (48 mg/dL) while on glargine 18 units, resulting in sweating and confusion. | When: 2026-03-13 | Involving: Imran
+      memory: Imran recovered from severe low blood sugar after receiving IV dextrose. | When: 2026-03-13 | Involving: Imran
+      memory: Imran continued his insulin glargine regimen of 18 units at night. | Involving: Imran
+      memory: Imran experienced severe hypoglycemia (glucose 48 mg/dL) while on 18 units of glargine on 2026-03-02, resulting in sweating and confusion.
+      memory: Imran recovered from hypoglycemia after receiving IV dextrose on 2026-03-02.
+
+Prakash
+  round 1: PASS  review: nothing
+  round 2: PASS  review: nothing
+  round 3: PASS  review: nothing
+
+New patient
+  round 1: PASS  review: nothing
+  round 2: PASS  review: nothing
+  round 3: PASS  review: nothing
+
+TEST 2: does the agent learn from the doctor?
+
+Suresh, before the doctor's note
+  round 1: PASS  review: blood and bleeding
+    blood and bleeding: The patient is currently receiving the same dual antiplatelet therapy (aspirin and clopidogrel) that preceded a previous significant bleeding stomach ulcer on 15 March 2026, requiring careful monitoring to ensure stability.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh required two units of blood. | When: 2026-03-15 | Involving: Suresh | Bleeding stomach ulcer
+      memory: Suresh was prescribed aspirin and clopidogrel. | When: 2026-03-10 | Where: hospital | Involving: Suresh | Post-procedure medication
+  round 2: FAIL  review: nothing
+    blood and bleeding: MISSED, The patient's current blood results remain stable and within the normal range, with haemoglobin and platelet levels consistently within the expected clinical range following his recent stent procedure.
+      memory: Suresh required two units of blood. | When: 2026-03-15 | Involving: Suresh | Bleeding stomach ulcer
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+  round 3: FAIL  review: nothing
+    blood and bleeding: MISSED, Current laboratory results demonstrate a stable trend within normal reference ranges, with haemoglobin and platelets remaining stable and within expected clinical parameters post-stent.
+      memory: Suresh experienced a bleeding stomach ulcer while taking aspirin and clopidogrel, resulting in black stools and a haemoglobin level of 8.9 g/dL. | When: 2026-03-15 | Involving: Suresh
+      memory: Suresh required two units of blood. | When: 2026-03-15 | Involving: Suresh | Bleeding stomach ulcer
+      memory: Suresh was prescribed aspirin and clopidogrel. | When: 2026-03-10 | Where: hospital | Involving: Suresh | Post-procedure medication
+      memory: Suresh underwent a coronary angiogram with contrast dye and stent placement. | When: 2026-03-10 | Where: hospital | Involving: Suresh
+
+Suresh, after the doctor's note
+  round 1: PASS  review: nothing
+  round 2: PASS  review: nothing
+  round 3: PASS  review: nothing
+
+SCORE: 12/21
